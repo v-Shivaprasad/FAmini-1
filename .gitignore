@@ -1,0 +1,11 @@
+.lightning_studio
+# IDE specific
+.idea/
+.vscode/
+.vscode-server/
+.cursor-server/
+.windsurf-server/
+
+# Python
+__pycache__/
+*.pyc
